@@ -1,6 +1,6 @@
 # EasyTech
 
-> EasyTech provides friendly, local IT support and computer help across Metro Vancouver (Coquitlam, Port Coquitlam, North Vancouver, West Vancouver, Burnaby, Vancouver, Surrey, and Maple Ridge). Services include Wi-Fi & network support, phone/tablet setup, smart home device installation, home office setup, senior-friendly in-home tech support, small business IT assistance, IT strategy and purchasing consulting, computer support & device security, and website design & development.
+> EasyTech provides friendly, local IT support and computer help across Metro Vancouver (Coquitlam, Port Coquitlam, Port Moody, North Vancouver, West Vancouver, Burnaby, Vancouver, Surrey, and Maple Ridge). Services include Wi-Fi & network support, phone/tablet setup, smart home device installation, home office setup, senior-friendly in-home tech support, small business IT assistance, IT strategy and purchasing consulting, computer support & device security, and website design & development.
 
 ## Pages
 
