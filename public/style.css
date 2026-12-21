@@ -1316,3 +1316,13 @@ button:hover {
     margin: 0 0.5rem;
   }
 }
+
+/* Compact CookieYes banner on phones, so it doesn't cover the headline.
+   CookieYes injects its own styles after load, hence !important. */
+@media (max-width: 600px) {
+  .cky-consent-container .cky-consent-bar { padding: 12px 14px !important; }
+  .cky-consent-container .cky-title { display: none !important; }
+  .cky-consent-container .cky-notice-des, .cky-consent-container .cky-notice-des p { font-size: 13px !important; line-height: 1.4 !important; margin: 0 !important; }
+  .cky-consent-container .cky-notice-btn-wrapper { display: flex !important; flex-direction: row !important; flex-wrap: nowrap !important; gap: 8px !important; margin: 10px 0 0 !important; padding: 0 !important; }
+  .cky-consent-container .cky-notice-btn-wrapper .cky-btn { flex: 1 1 0 !important; width: auto !important; min-width: 0 !important; margin: 0 !important; padding: 10px 4px !important; font-size: 13px !important; min-height: 44px !important; white-space: nowrap !important; }
+}
