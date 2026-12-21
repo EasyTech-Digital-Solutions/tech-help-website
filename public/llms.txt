@@ -6,7 +6,7 @@
 
 - [Home](https://easytechvancouver.ca/): Overview of IT support services, pricing, tech tips, and contact information for EasyTech.
 - [Business IT Support](https://easytechvancouver.ca/business-it-support): IT services for small businesses in Metro Vancouver, including network security, Microsoft 365 & email migration, cloud backups, employee tech training, and IT strategy and purchasing consulting.
-- [Senior Tech Support](https://easytechvancouver.ca/senior-tech-support): Patient, jargon-free in-home tech support for seniors, covering phones/tablets, computers, Smart TVs, and online safety/scam protection.
+- [Computer Help for Seniors](https://easytechvancouver.ca/computer-help-for-seniors): In-home help for seniors with computers, phones and tablets, email and Microsoft 365, video calls, printers, Smart TVs, Wi-Fi, passwords, and scam safety.
 - [Contact](https://easytechvancouver.ca/contact): Request a free quote or book a service by phone, WhatsApp, or contact form.
 - [Privacy Policy](https://easytechvancouver.ca/privacy-policy): What information EasyTech collects, how it's used, and your choices.
 - [Terms of Service](https://easytechvancouver.ca/terms-of-service): The rules and conditions for using the site and EasyTech's services.
